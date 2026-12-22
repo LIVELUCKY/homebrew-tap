@@ -1,28 +1,28 @@
 class Nametrail < Formula
   desc "Code search for AI coding agents across repositories and languages"
   homepage "https://github.com/LIVELUCKY/nametrail"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.2/nametrail-aarch64-apple-darwin.tar.gz"
-      sha256 "1af74d7e9941653292bffe546fbae493aa232d92d79b5549a144f1a0aabee7f1"
+      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.3/nametrail-aarch64-apple-darwin.tar.gz"
+      sha256 "b03460669f549485de992cc1f38aa3cc36d59b61ae329500b7d6155ca0802a82"
     end
     on_intel do
-      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.2/nametrail-x86_64-apple-darwin.tar.gz"
-      sha256 "a30d52e160caa8633ed6fe615b175b5c1881c0b51a3b9cbaa98211f36c8bed55"
+      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.3/nametrail-x86_64-apple-darwin.tar.gz"
+      sha256 "5b7c6cc42a29b50fc99d187802173789863b42e5d92b4bd907da7c4ffe513aba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.2/nametrail-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7bcef83685fa1778626463fd2f0b2adbda7cb6b0f29d18ced9f1084bf04e5f0e"
+      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.3/nametrail-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a4879e540ab8e491f6a6582b91ccc894a0d7f2968d588eeda42a53aa4f1e1d26"
     end
     on_intel do
-      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.2/nametrail-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8d3c24569265aa44d1e22cb0d99412a469bd9e9bb41b14d0e2cc5496abc80644"
+      url "https://github.com/LIVELUCKY/nametrail/releases/download/v0.1.3/nametrail-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "914042bc7dacef49d7046d3cbf42e067f464e79d7ff9ce6f28f60b7447a6035b"
     end
   end
 
